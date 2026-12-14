@@ -65,6 +65,10 @@
 
 					<div class="table-wrapper">
 						<table class="alt">
+							<colgroup>
+								<col style="width: 35%;">
+								<col style="width: 65%;">
+							</colgroup>
 							<thead>
 								<tr>
 
@@ -102,7 +106,7 @@
 								</tr>
 								<tr>
 									<td><b>Регистрация</b></td>
-									<td>ОТКРЫТА, закроется 12 Декабря</td>
+									<td>ЗАКРЫТА</td>
 								</tr>
 
 
@@ -197,7 +201,7 @@
 			<section id="five">
 				<div class="container">
 					<h3>Регистрация</h3>
-					<p>Регистрация на турнир сейчас <b>ОТКРЫТА</b> и будет доступна до 12 декабря.</p>
+					<p>Регистрация на турнир сейчас <b>ЗАКРЫТА</b> и была доступна до 12 декабря.</p>
 					<p>При достижении максимального количества зарегистрированных участников до 12 декабря все новые заявки будут автоматически добавляться в лист ожидания.</p>
 					<p>Лист ожидания будет открыт вплоть до начала турнира, так что место может освободиться даже незадолго до даты. Мы постараемся предупредить вас как можно раньше.</p>
 					<p>Если вы хотите отменить регистрацию или у вас есть вопросы, свяжитесь с организатором в Telegram: <a href="https://telegram.me/leerinnen">@leerinnen</a> — или по электронной почте <a href="mailto:dokudan.std@gmail.com">dokudan.std@gmail.com</a>.</p>
@@ -205,40 +209,42 @@
 					<p><b>ВНИМАНИЕ</b> форма заполняется на ЛАТИНИЦЕ с использованием вашего настоящего имени и фамилии!</p>
                     <br>
 					<p><b>!ВНИМАНИЕ!</b></p>
-					<p>Лимит по количеству участников был достигнут. Все новые заявки на регистрацию автоматически будут попадать в лист ожидания.</p>
+					<p>Регистрая ЗАКРЫТА. Если вы хотите зарегистрироваться в качестве игрока замены, то обращайтесь к организаторам напрямую.</p>
 					<br>
 
 
 
-					<form method="post" action="https://formspree.io/f/myekbjgj">
-						<div class="row gtr-uniform">
-							<div class="col-6 col-12-xsmall"><input type="text" name="fname" id="fname"
-									placeholder="Имя" required/></div>
-							<div class="col-6 col-12-xsmall"><input type="text" name="lname" id="lname"
-									placeholder="Фамилия" required/></div>
-							<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email"
-									placeholder="Email" required/></div>
-							<div class="col-6 col-12-xsmall"><input type="text" name="country" id="name"
-									placeholder="Страна" required/></div>
-							<div class="col-12"><input type="text" name="emaid" id="emaid"
-									placeholder="EMA id (если известен)" /></div>			
-							<div class="col-12">
-								<input type="checkbox" name="rules" id="rules" unchecked required/>
-								<label for="rules">Я согласен(на) на фотосъёмку для использования на сайте турнира и в промоматериалах в социальных сетях клуба «Суикен».</label>
+					<form method="post" action="">
+						<fieldset disabled>
+							<div class="row gtr-uniform">
+								<div class="col-6 col-12-xsmall"><input type="text" name="fname" id="fname"
+										placeholder="Имя" required/></div>
+								<div class="col-6 col-12-xsmall"><input type="text" name="lname" id="lname"
+										placeholder="Фамилия" required/></div>
+								<div class="col-6 col-12-xsmall"><input type="email" name="email" id="email"
+										placeholder="Email" required/></div>
+								<div class="col-6 col-12-xsmall"><input type="text" name="country" id="name"
+										placeholder="Страна" required/></div>
+								<div class="col-12"><input type="text" name="emaid" id="emaid"
+										placeholder="EMA id (если известен)" /></div>			
+								<div class="col-12">
+									<input type="checkbox" name="rules" id="rules" unchecked required/>
+									<label for="rules">Я согласен(на) на фотосъёмку для использования на сайте турнира и в промоматериалах в социальных сетях клуба «Суикен».</label>
+								</div>
+								<div class="col-12">
+									<input type="checkbox" name="personald" id="personald" unchecked required/>
+									<label for="personald">Я даю согласие на обработку моих персональных данных (имя, фамилия, страна и EMA id — для отображения на сайте турнира; email — для связи со мной организаторами).</label>
+								</div>
+								<div class="col-12"><textarea name="message" id="message" placeholder="Любые дополнительные комментарии"
+										rows="2"></textarea></div>
+								<div class="col-12">
+									<ul class="actions">
+										<li><input type="submit" class="primary" value="Отправить" /></li>
+										<li><input type="reset" value="Сбросить" /></li>
+									</ul>
+								</div>
 							</div>
-							<div class="col-12">
-								<input type="checkbox" name="personald" id="personald" unchecked required/>
-								<label for="personald">Я даю согласие на обработку моих персональных данных (имя, фамилия, страна и EMA id — для отображения на сайте турнира; email — для связи со мной организаторами).</label>
-							</div>
-							<div class="col-12"><textarea name="message" id="message" placeholder="Любые дополнительные комментарии"
-									rows="2"></textarea></div>
-							<div class="col-12">
-								<ul class="actions">
-									<li><input type="submit" class="primary" value="Отправить" /></li>
-									<li><input type="reset" value="Сбросить" /></li>
-								</ul>
-							</div>
-						</div>
+						</fieldset>
 					</form>
 					
 				</div>
@@ -247,16 +253,17 @@
 				<div class="container">
 					<h3>Список участников</h3>
 					<p>Список обновляется ежедневно.</p>
-					<p>Последнее обновление: 12.12.</p>
+					<p>Последнее обновление: 14.12.</p>
 					<h4>Зарегистрированные игроки</h4>
 					<div class="table-wrapper">
 						<table>
 							<colgroup>
-								<col style="width: 10%;">
+								<col style="width: 6%;">
 								<col style="width: 25%;">
 								<col style="width: 25%;">
-								<col style="width: 20%;">
-								<col style="width: 20%;">
+								<col style="width: 15%;">
+								<col style="width: 15%;">
+								<col style="width: 14%;">
 							</colgroup>
 							<thead>
 								<tr>
@@ -265,6 +272,7 @@
 									<th>Фамилия</th>
 									<th>Страна</th>
 									<th>EMA id</th>
+									<th>Подтвержден</th>
 								</tr>
 							</thead>
 							<tbody>
@@ -274,6 +282,7 @@
 									<td>Haruchka</td>
 									<td>Беларусь</td>
 									<td>20000016</td>
+									<td><i class="icon solid fa-check"></i></td>
 								</tr>
 								<tr>
 									<td>2</td>
@@ -281,6 +290,7 @@
 									<td>Amelevich</td>
 									<td>Беларусь</td>
 									<td>20000006</td>
+									<td><i class="icon solid fa-check"></i></td>
 								</tr>
 								<tr>
 									<td>3</td>
@@ -288,6 +298,7 @@
 									<td>Bizhanova</td>
 									<td>Беларусь</td>
 									<td>20000012</td>
+									<td><i class="icon solid fa-check"></i></td>
 								</tr>
 								<tr>
 									<td>4</td>
@@ -295,6 +306,7 @@
 									<td>Trubilo</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>5</td>
@@ -302,6 +314,7 @@
 									<td>Aksamit</td>
 									<td>Беларусь</td>
 									<td>20000010</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>6</td>
@@ -309,6 +322,7 @@
 									<td>Dzmitrychenka</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>7</td>
@@ -316,6 +330,7 @@
 									<td>Zhahorau</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>8</td>
@@ -323,6 +338,7 @@
 									<td>Egorowa</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td> 9</td>
@@ -330,6 +346,7 @@
 									<td>Seviaryn</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>10</td>
@@ -337,6 +354,7 @@
 									<td>Andreyev</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>11</td>
@@ -344,6 +362,7 @@
 									<td>Aksamit</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>12</td>
@@ -351,6 +370,7 @@
 									<td>Shanta</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>13</td>
@@ -358,6 +378,7 @@
 									<td>Yurechka</td>
 									<td>Беларусь</td>
 									<td>20000030</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>14</td>
@@ -365,6 +386,7 @@
 									<td>Tsyvinski</td>
 									<td>Беларусь</td>
 									<td>20000004</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>15</td>
@@ -372,6 +394,7 @@
 									<td>Bubnovich</td>
 									<td>Беларусь</td>
 									<td>20000013</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>16</td>
@@ -379,6 +402,7 @@
 									<td>Drabysheuski</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>17</td>
@@ -386,6 +410,7 @@
 									<td>Malchanau</td>
 									<td>Беларусь</td>
 									<td>20000021</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>18</td>
@@ -393,6 +418,7 @@
 									<td>Kamko</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>19</td>
@@ -400,6 +426,7 @@
 									<td>Egorov</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>20</td>
@@ -407,6 +434,7 @@
 									<td>Kudrashou</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>21</td>
@@ -414,6 +442,7 @@
 									<td>Sahnov</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>22</td>
@@ -421,6 +450,7 @@
 									<td>Krekhovets</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>23</td>
@@ -428,6 +458,7 @@
 									<td>Kuskova</td>
 									<td>Россия</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>24</td>
@@ -435,6 +466,7 @@
 									<td>Nikitinskiy</td>
 									<td>Россия</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>25</td>
@@ -442,6 +474,7 @@
 									<td>Loika</td>
 									<td>Беларусь</td>
 									<td>20000020</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>26</td>
@@ -449,6 +482,7 @@
 									<td>Karpeka</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>27</td>
@@ -456,6 +490,7 @@
 									<td>Tananushka</td>
 									<td>Беларусь</td>
 									<td>20000003</td>
+									<td><i class="icon solid fa-check"></i></td>
 								</tr>
 								<tr>
 									<td>28</td>
@@ -463,6 +498,7 @@
 									<td>Grishchenko</td>
 									<td>Россия</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>29</td>
@@ -470,6 +506,7 @@
 									<td>Grishchenko</td>
 									<td>Россия</td>
 									<td>-</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>30</td>
@@ -477,6 +514,7 @@
 									<td>Rutkouski</td>
 									<td>Беларусь</td>
 									<td>20000029</td>
+									<td><i class=""></i></td>
 								</tr>
 								<tr>
 									<td>31</td>
@@ -484,6 +522,15 @@
 									<td>Serhiyenka</td>
 									<td>Беларусь</td>
 									<td>-</td>
+									<td><i class=""></i></td>
+								</tr>
+								<tr>
+									<td>32</td>
+									<td>Tatsiana</td>
+									<td>Mikhalchenia</td>
+									<td>Беларусь</td>
+									<td>20000007</td>
+									<td><i class=""></i></td>
 								</tr>
 							</tbody>
 						</table>
